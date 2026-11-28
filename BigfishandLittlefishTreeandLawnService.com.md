@@ -2,4 +2,4 @@ When severe weather strikes and trees become hazards, Big Fish & Little Fish is 
 
 [emergency tree service Macclenny FL](https://www.bigfishandlittlefishtreeandlawnservice.com/emergency-tree-service/)
 
-![alt](blob:https://express.adobe.com/f2880e22-8d8a-42f4-b4b7-c92e23fc3afb)
+![alt](https://t1301090000001190.p.clickup-attachments.com/t1301090000001190/97b696aa-b7dc-4374-a203-679ea4fa3bb5/screencapture-bigfishandlittlefishtreeandlawnservice-2026-11-03-11_13_46.png)
